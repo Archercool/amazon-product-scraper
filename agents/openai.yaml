@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Product Scraper"
+  short_description: "Scrape Amazon products - images, text, Word doc"
+  default_prompt: "Scrape this Amazon product: [URL]"
